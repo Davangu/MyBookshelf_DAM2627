@@ -42,7 +42,7 @@ fun LoginScreen(goToHome: (String) -> Unit, goToRegister: () -> Unit) {
 fun LoginButton(goToHome: (String) -> Unit, userName: String) {
     Button(
         onClick = { goToHome(userName) },
-        content = { Text("Login") }
+        content = { Text("LOGIN") }
     )
 }
 
