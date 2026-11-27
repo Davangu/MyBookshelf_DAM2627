@@ -28,7 +28,7 @@ fun LoginScreen(goToHome: (String) -> Unit, goToRegister: () -> Unit) {
         Column(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 8.dp, vertical = 40.dp),
+                .padding(horizontal = 32.dp, vertical = 40.dp),
             horizontalAlignment = CenterHorizontally,
             verticalArrangement = spacedBy(16.dp)
         ) {
