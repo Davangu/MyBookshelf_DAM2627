@@ -1,4 +1,4 @@
-package com.davangu.mybookshelf.screens
+package com.davangu.mybookshelf.screens.home
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box

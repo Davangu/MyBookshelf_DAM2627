@@ -40,6 +40,7 @@ android {
 
 dependencies {
     implementation(libs.kotlinx.serialization.core)
+    implementation(libs.androidx.compose.runtime.livedata)
 
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)

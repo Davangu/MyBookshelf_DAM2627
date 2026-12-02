@@ -5,8 +5,9 @@ import androidx.navigation3.runtime.entryProvider
 import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.ui.NavDisplay
 import com.davangu.mybookshelf.navigation.Routes.*
-import com.davangu.mybookshelf.screens.HomeScreen
-import com.davangu.mybookshelf.screens.LoginScreen
+import com.davangu.mybookshelf.screens.home.HomeScreen
+import com.davangu.mybookshelf.screens.login.LoginScreen
+import com.davangu.mybookshelf.screens.login.LoginViewModel
 
 @Composable
 fun NavigationWrapper() {
@@ -19,11 +20,9 @@ fun NavigationWrapper() {
             entryProvider {
                 entry<Login> {
                     LoginScreen(
+                        loginViewModel = LoginViewModel(),
                         goToHome = {
                             backStack.add(Home(user = it))
-                        },
-                        goToRegister = {
-                            backStack.add(Register)
                         }
                     )
                 }

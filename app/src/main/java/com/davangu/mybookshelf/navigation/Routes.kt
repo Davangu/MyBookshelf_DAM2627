@@ -8,8 +8,5 @@ sealed class Routes: NavKey {
     data object Login:Routes()
 
     @Serializable
-    data object Register:Routes()
-
-    @Serializable
     data class Home(val user:String):Routes()
 }
