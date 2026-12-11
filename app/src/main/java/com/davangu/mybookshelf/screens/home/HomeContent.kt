@@ -4,6 +4,7 @@ import com.davangu.mybookshelf.R
 import com.davangu.mybookshelf.domain.model.Book
 
 import android.annotation.SuppressLint
+import android.util.Log
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -47,6 +48,7 @@ fun BookCard(book:Book) {
         context.resources.getIdentifier(book.cover,
             "drawable", context.packageName)
     }
+    Log.i("Cover", "resId = $resId, bookCover = ${book.cover}")
     Card(modifier = Modifier.padding(8.dp)
     ) {
         Image(painter = painterResource(resId),
@@ -69,7 +71,9 @@ fun BookCard(book:Book) {
             else R.drawable.ic_not_fav),
                 contentDescription = "Favourite or not",
                 modifier = Modifier.padding(6.dp))
-            Text(modifier = Modifier.padding(6.dp).fillMaxWidth(),
+            Text(modifier = Modifier
+                .padding(6.dp)
+                .fillMaxWidth(),
                 text = "${book.year}",
                 textAlign = TextAlign.End)
         }
